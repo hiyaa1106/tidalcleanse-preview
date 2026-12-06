@@ -3,6 +3,7 @@
 Public team-review version of the TidalCleanse website.
 
 - [Live website](https://hiyaa1106.github.io/tidalcleanse-preview/)
+- [Research Notes](https://hiyaa1106.github.io/tidalcleanse-preview/research.html)
 - [Leave teammate feedback](https://github.com/hiyaa1106/tidalcleanse-preview/issues/1)
 
 ## Review
@@ -21,3 +22,6 @@ Static `index.html`, with embedded imagery, program marks, map geography, CSS, a
 - Recognition statements and founding history were supplied by the founder.
 
 Website content and TidalCleanse identity are not offered under an open-source license. Third-party assets retain their own terms.
+
+## Latest update
+Added the founder-reported $3,000 from the 1789 Student Venture Fund, three sourced Research Notes, and an ungated formulator development overview. The inquiry form now requires only an email; the note is optional. Advisor identity/portrait and a public business contact destination still require founder confirmation.

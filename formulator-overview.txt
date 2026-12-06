@@ -1,0 +1,23 @@
+TidalCleanse | Formulator development overview
+Updated 6 December 2026
+
+WHAT WE ARE DEVELOPING
+Sargassum-derived cosmetic ingredient pathways, currently in research and development.
+
+RESEARCH PATHWAYS
+1. Fucoidan-rich extract: investigating a sulfated-polysaccharide fraction for possible cosmetic applications.
+2. Phlorotannin-rich extract: investigating polyphenol-rich fractions and antioxidant research potential.
+3. Alginate: investigating texture, thickening, and stabilization.
+4. Aqueous extract: investigating water-soluble fractions in a multi-extract approach.
+
+A SHORT DEVELOPMENT BRIEF
+A function or question is enough to begin. If known, useful optional details include product format, target pH, processing temperature, compatibility needs, sensory goals, intended market, and timing. Do not send a confidential formula through public GitHub comments.
+
+WHAT THIS IS NOT
+This is not a technical data sheet, certificate of analysis, safety dossier, specification, price list, claim substantiation, or confirmation of sample/commercial availability. Those requirements remain to be established.
+
+RESEARCH NOTES
+https://hiyaa1106.github.io/tidalcleanse-preview/research.html
+
+WEBSITE
+https://hiyaa1106.github.io/tidalcleanse-preview/
