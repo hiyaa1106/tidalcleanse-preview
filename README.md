@@ -16,8 +16,11 @@ The formulator controls are editable example inputs for a visitor's inquiry, not
 
 Contact links open a prefilled email to hiyaadeepwork@gmail.com. Nothing is sent automatically, and the site does not submit a server-side form. Do not post confidential formulas or unpublished research in the public review issue.
 
-## Founder portraits and cursive names
-Founder identities are corroborated by public UNC/TidalCleanse profiles and the founder's request. Hiyaa Rathod's portrait is from the UNC University Library AI Fellows page (https://library.unc.edu/news/introducing-the-2025-2026-library-ai-fellows). Ling Xiong's portrait is downloaded from her verified public LinkedIn profile (https://www.linkedin.com/in/ling-xiong), which is linked by UNC Kenan-Flagler's internship page. Cursive name treatments are typeset decorative names, not scans of authentic signatures.
+## Shared founder photo
+The founder supplied a shared photograph of Hiyaa Rathod and Ling Xiong. It is cropped to remove screenshot borders and handwritten labels. The two individual founder portraits and all decorative signature treatments have been removed. Advisor portraits remain monochrome.
+
+## Recognition and press
+TCU Values and Ventures semifinalist recognition is listed as 40 of 120 teams, as specified by the founder. GrepBeat coverage is linked to https://grepbeat.com/2026/11/05/meet-the-six-startups-from-rdcws-climate-tech-showcase-social/#TidalCleanse .
 
 ## Other assets and sources
 Ocean photograph: Caleb Jones, Gulf Shores, CC0 via Wikimedia Commons. Geographic base: Natural Earth public domain; Sargassum regions are illustrative context, not live distribution or supplier locations. Ecological context: NOAA.
