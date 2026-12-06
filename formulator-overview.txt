@@ -21,3 +21,7 @@ https://hiyaa1106.github.io/tidalcleanse-preview/research.html
 
 WEBSITE
 https://hiyaa1106.github.io/tidalcleanse-preview/
+
+FORMULATION WORKSPACE
+https://hiyaa1106.github.io/tidalcleanse-preview/formulators.html
+Editable inquiry inputs are not ingredient performance specifications.

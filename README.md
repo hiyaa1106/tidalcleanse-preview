@@ -1,30 +1,29 @@
 # TidalCleanse website preview
 
-Public team-review version of the TidalCleanse website.
-
-- [Live website](https://hiyaa1106.github.io/tidalcleanse-preview/)
+- [Home](https://hiyaa1106.github.io/tidalcleanse-preview/)
+- [Ingredients](https://hiyaa1106.github.io/tidalcleanse-preview/ingredients.html)
+- [For Formulators](https://hiyaa1106.github.io/tidalcleanse-preview/formulators.html)
+- [Ocean](https://hiyaa1106.github.io/tidalcleanse-preview/ocean.html)
 - [Research Notes](https://hiyaa1106.github.io/tidalcleanse-preview/research.html)
-- [Leave teammate feedback](https://github.com/hiyaa1106/tidalcleanse-preview/issues/1)
-
-## Review
-Open the site on desktop and mobile. Comment in the review issue with the section, device, suggested change, and an optional screenshot. A GitHub account is required to comment. Do not post confidential formulations, personal details, or unpublished research in this public repository.
-
-## Current status
-TidalCleanse is developing Sargassum-derived cosmetic ingredients. Research pathways are not commercially released products. Ingredient specifications, safety, efficacy, supply, and impact claims remain subject to validation. Contact links now open the visitor’s email app with a prefilled inquiry to hiyaadeepwork@gmail.com. The site does not submit a server-side form or send an email automatically.
+- [Founders, advisors, and journey](https://hiyaa1106.github.io/tidalcleanse-preview/about.html)
+- [Teammate feedback](https://github.com/hiyaa1106/tidalcleanse-preview/issues/1)
 
 ## Implementation
-Static `index.html`, with embedded imagery, program marks, map geography, CSS, and JavaScript. Google Fonts is optional; system fonts provide a fallback. GitHub Pages deploys from the root of `main`.
+A static multi-page site. Shared styles.css and app.js power real destination pages, mobile navigation, ingredient tabs, the illustrative Sargassum map, and the formulator brief builder. GitHub Pages serves the root of main.
 
-## Credits and marks
-- Ocean photograph: Caleb Jones, Gulf Shores, CC0 via Wikimedia Commons.
-- Geographic base: Natural Earth public-domain data. The Sargassum regions are illustrative context, not live distribution or TidalCleanse sourcing locations. Ecological context: NOAA.
-- UNC, Duke Design Climate, and NSF marks identify factual educational/program participation, not product endorsement. Marks remain property of their respective owners; review usage permissions before a formal commercial launch.
-- Recognition statements and founding history were supplied by the founder.
+## Technical data status
+The formulator controls are editable example inputs for a visitor's inquiry, not measured compatibility ranges or recommended use levels. The characterization matrix is a development roadmap, not a specification, certificate of analysis, or completed safety dossier. TidalCleanse ingredients remain in research and development.
 
-Website content and TidalCleanse identity are not offered under an open-source license. Third-party assets retain their own terms.
+Contact links open a prefilled email to hiyaadeepwork@gmail.com. Nothing is sent automatically, and the site does not submit a server-side form. Do not post confidential formulas or unpublished research in the public review issue.
 
-## Latest update
-Added the founder-reported $3,000 from the 1789 Student Venture Fund, three sourced Research Notes, and an ungated formulator development overview. The founder confirmed the advisors and approved hiyaadeepwork@gmail.com as the public inbox. Five verified public professional portraits are included: Judy Ledlee, Lindsay Dubbs, Brooke Lynn Elzweig, Bill Bobbitt, and Shannon Parker. Formulator contact is now one-click email with a copy-address alternative.
+## Founder portraits and cursive names
+Founder identities are corroborated by public UNC/TidalCleanse profiles and the founder's request. Hiyaa Rathod's portrait is from the UNC University Library AI Fellows page (https://library.unc.edu/news/introducing-the-2025-2026-library-ai-fellows). Ling Xiong's portrait is downloaded from her verified public LinkedIn profile (https://www.linkedin.com/in/ling-xiong), which is linked by UNC Kenan-Flagler's internship page. Cursive name treatments are typeset decorative names, not scans of authentic signatures.
 
-## Advisor portrait sources
-Advisor relationships were confirmed by the founder on 6 December 2026. Professional profiles and portraits: Judy Ledlee (Duke Innovation & Entrepreneurship / Scholars@Duke); Lindsay Dubbs (UNC Institute for the Environment); Bill Bobbitt and Shannon Parker (Duke Design Climate); Brooke Lynn Elzweig (Duke Nicholas School of the Environment). Profile links are attached to the portrait cards. Photos remain the property of their respective owners.
+## Other assets and sources
+Ocean photograph: Caleb Jones, Gulf Shores, CC0 via Wikimedia Commons. Geographic base: Natural Earth public domain; Sargassum regions are illustrative context, not live distribution or supplier locations. Ecological context: NOAA.
+
+Advisor relationships were confirmed by the founder. Professional portraits: Judy Ledlee (Duke), Lindsay Dubbs (UNC), Brooke Lynn Elzweig (Duke Nicholas), Bill Bobbitt and Shannon Parker (Duke Design Climate). Portrait cards link to the source profiles. All advisor photos remain grayscale, including on hover.
+
+Institutional marks acknowledge factual educational/program context, not product certification. All photos and third-party marks retain their respective ownership and terms. Recognition and funding were supplied by the founder. Optional Google Fonts have system fallbacks.
+
+Website content and the TidalCleanse identity are not offered under an open-source license.
