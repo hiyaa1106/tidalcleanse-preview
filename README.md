@@ -30,3 +30,6 @@ Advisor relationships were confirmed by the founder. Professional portraits: Jud
 Institutional marks acknowledge factual educational/program context, not product certification. All photos and third-party marks retain their respective ownership and terms. Recognition and funding were supplied by the founder. Optional Google Fonts have system fallbacks.
 
 Website content and the TidalCleanse identity are not offered under an open-source license.
+
+## Compact layouts and public FAQ
+Ocean introduction replaced by a single-line June 2018 fact sourced to Wang et al., Science (2019), https://www.science.org/doi/10.1126/science.aaw7912. Founder bios sit under the shared photo in two columns, research notes are vertically stacked, and milestones use four compact chronological panels. The homepage retains the five-card awards row and adds eight native disclosure FAQs for general visitors. Safety, commercial readiness, ecological context, and impact statements retain research-stage caveats. Brooke's supplied portrait is cropped to center the face consistently; all advisor images remain grayscale.
